@@ -1329,7 +1329,25 @@ public:
                     // 4. Evaluate Recoil
 
                     reading.recoil_complete = (troughAccel < recoilThresholdG);
-
+Serial.printf(
+    "[RECOIL DATA] "
+    "Time=%lu | "
+    "Trough=%.3f | "
+    "Threshold=%.3f | "
+    "RawDepth=%.2f | "
+    "Depth=%.2f | "
+    "DepthKnown=%d | "
+    "Duration=%lu | "
+    "Result=%s\n",
+    (unsigned long)currentMillis,
+    troughAccel,
+    recoilThresholdG,
+    physicalDepthCm,
+    reading.depth_cm,
+    depthKnown ? 1 : 0,
+    (unsigned long)rawStrokeDurationMs,
+    reading.recoil_complete ? "FULL" : "PARTIAL"
+);
 
 
                     // 5. Update Chest Compression Fraction

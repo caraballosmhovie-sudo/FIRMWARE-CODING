@@ -53,7 +53,7 @@ namespace CPReadyConfig {
     // (10.85) is the empirical least-squares optimum for 1-MPU chest-only mode against the
     // Laerdal Little Anne QC ground-truth sensors (0.96875x pad/vest compliance correction, MAE 1.88 mm).
     constexpr float       NOMINAL_INTEGRATOR_K                = 11.2f;     // Unscaled 1.0x integrator reference denominator
-    constexpr float       DEPTH_CALIBRATION_K                 = 10.85f;    // Manikin profile default K (1-MPU ground-truth optimum)
+    constexpr float       DEPTH_CALIBRATION_K                 = 11.45f;    // Manikin profile default K (1-MPU ground-truth optimum)
     constexpr float       COMPRESSION_START_THRESHOLD_G       = 0.28f;     // Downstroke acceleration trigger threshold (g)
     constexpr float       RECOIL_THRESHOLD_G                  = -0.25f;    // Upward rebound threshold to confirm release (g; 1-MPU Little Anne optimum)
 
